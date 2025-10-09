@@ -1,5 +1,5 @@
 # stock-predictor
-Of course! Here is a comprehensive README file for the provided Python code, explaining its purpose, methodology, and results in a clear, structured format.
+
 
 ---
 
