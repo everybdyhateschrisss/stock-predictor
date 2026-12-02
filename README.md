@@ -1,8 +1,3 @@
-# stock-predictor
-
-
----
-
 # S&P 500 Daily Movement Prediction using a Random Forest Classifier
 
 This project is a Python script that uses a machine learning model to predict whether the S&P 500 index (`^GSPC`) will close higher on the next trading day compared to the current day. It fetches historical data, engineers predictive features, and employs a robust backtesting strategy to evaluate the model's performance.
@@ -54,6 +49,14 @@ After running the backtest on data from 1993 to 2025 with the engineered feature
 - **Why is this significant?** Historically, the S&P 500 has a slight upward bias, closing higher about 53.7% of the time in our dataset. Our model's precision of 57.5% demonstrates a modest but clear improvement over random chance or simply guessing "up" every day.
 - **Trade-off:** By setting a high confidence threshold (60%), the model makes fewer "up" predictions but ensures the ones it does make are of higher quality. In the final backtest, it predicted an "up" day only 871 times versus 4627 "down" day predictions.
 
+## Project structure
+
+```
+.
+└── notebooks/
+    └── sp500_movement_prediction.ipynb   # Data acquisition, feature engineering, backtesting, model
+```
+
 ## Requirements
 
 You will need Python 3 and the following libraries. You can install them using pip:
@@ -64,10 +67,14 @@ pip install yfinance scikit-learn pandas matplotlib
 
 ## How to Run
 
-1.  Save the code as a Python script (e.g., `sp500_prediction.py`) or in a Jupyter Notebook.
+1.  Install the requirements above.
 2.  Make sure you have an active internet connection to download the data from Yahoo Finance.
-3.  Execute the script or run the cells in the notebook.
+3.  Open `notebooks/sp500_movement_prediction.ipynb` and run the cells in order.
 
 ## Disclaimer
 
 **This project is for educational purposes only and should not be considered financial advice.** Stock market prediction is inherently complex and risky. The model's past performance is not indicative of future results. Do not use this code for making real investment decisions.
+
+## Author
+
+Built by [Khutso Sentsho](https://github.com/everybdyhateschrisss) - data engineer and consultant.
